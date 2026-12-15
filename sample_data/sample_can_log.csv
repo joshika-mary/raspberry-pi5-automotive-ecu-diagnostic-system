@@ -1,0 +1,5 @@
+timestamp,can_id,rpm,temperature_c,throttle_pct,status,counter,event
+2026-01-01T00:00:00.000+00:00,0x100,800,28.0,0,5,0,
+2026-01-01T00:00:00.100+00:00,0x100,2200,28.0,25,5,1,
+2026-01-01T00:00:00.200+00:00,0x100,6100,28.0,95,5,2,
+2026-01-01T00:00:00.200+00:00,,,,,,,RAISED F002 Engine overspeed warning

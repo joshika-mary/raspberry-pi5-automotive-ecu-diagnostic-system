@@ -1,0 +1,2 @@
+# Circuit Connections (specification for KiCad/Fritzing)
+Nets: SPI0 (Pi) to MCP2515 #2; SPI (UNO) to MCP2515 #1; CANH and CANL between the two transceivers; common GND; 120 Ω between CANH and CANL at each end; DHT11 data to D2 with 10 kΩ pull-up (if the module lacks one); potentiometer wiper to A0. Pin tables: [hardware/pin-configuration.md](../hardware/pin-configuration.md). Level shift MISO and INT from any 5 V module to 3.3 V for the Pi.
