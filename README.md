@@ -133,7 +133,11 @@ RPM is simulated. DHT11 measures 0-50 °C ambient air, so the F001 limit is a de
 OBD-II/UDS services, more ECU nodes, SQLite storage, alerts, CAN FD.
 
 ## Contributors
-- [Your Name], [Teammates]
+Joshika Mary R
+Jeeva S
+Geoffrey Jones J
+Rajalakshmi S
+
 
 ## References
 Bosch CAN Specification 2.0 · Linux SocketCAN docs · python-can docs · MCP2515 datasheet · Raspberry Pi documentation.
